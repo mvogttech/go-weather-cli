@@ -4,6 +4,8 @@
 
 After being tired of going to different weather sources / websites filled with ads, I decided to create a simplistic free-to-use weather forecast report that I could access right in my terminal.
 
+For the Node.js version, run `npx zipwx 02108` with your US ZIP code. [See zipwx on GitHub](https://github.com/mvogttech/zipwx).
+
 ## Where Does The Information Come From?
 
 The weather forecast originates from weather.gov's public free-to-use API. Meaning this software will be free and accessible to anyone.
